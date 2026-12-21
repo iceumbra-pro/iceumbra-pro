@@ -30,7 +30,7 @@
 
 * **[Гармония (Harmony)](https://github.com/iceumbra-pro/Harmony)** - лёгкий нативный аудиоплеер для macOS 13+ (`Universal Binary`: Apple Silicon на всех версиях, Intel - до macOS 26 Tahoe).  
   Поддержка Lossless- и популярных аудиоформатов (`FLAC`, `ALAC`, `WAV`, `AIFF`, `MP3`, `M4A`, `AAC`, `MP4`, `CAF`) и плейлистов `M3U / M3U8`, 3 языка интерфейса, 3 цветовые темы, 10 FFT-анализаторов спектра в реальном времени и защита от дублей.  
-  → **[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** &middot; **[Страница на сайте](https://iceumbra-pro.github.io/#harmony)**
+  → **[Скачать Harmony-1.0.dmg](https://github.com/iceumbra-pro/Harmony/releases/download/v1.0/Harmony-1.0.dmg)** &middot; **[Страница на сайте](https://iceumbra-pro.github.io/#apps)**
 
 ### Контакты и поддержка
 
