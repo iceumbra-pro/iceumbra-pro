@@ -2,7 +2,7 @@
   <img src="IceUmbraBanner.jpg" alt="IceUmbra" width="100%">
 
   <h1>IceUmbra</h1>
-  <p>Лёгкие, быстрые и аккуратные нативные приложения для macOS 13 Ventura и выше</p>
+  <p>Лёгкие, быстрые и красивые нативные приложения для macOS 13 Ventura и выше</p>
 
   <p>
     <img src="https://img.shields.io/badge/macOS-13%20Ventura%2B-0f3b87?style=flat-square&logo=apple&logoColor=white" alt="macOS 13 Ventura+">
